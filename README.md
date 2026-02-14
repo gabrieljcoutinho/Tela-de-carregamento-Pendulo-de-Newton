@@ -24,3 +24,5 @@ O objetivo foi replicar o movimento de transferência de energia mecânica, onde
 
 ---
 Desenvolvido com foco em simplicidade e desempenho.
+
+<img width="188" height="79" alt="Image" src="https://github.com/user-attachments/assets/f3c410a6-c874-474f-88d0-7e331affdfcb" />
